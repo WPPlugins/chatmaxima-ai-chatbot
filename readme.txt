@@ -4,7 +4,7 @@ Tags: chatbot, ai, customer support, live chat, whatsapp
 Requires at least: 5.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.1.0
+Stable tag: 2.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -123,13 +123,19 @@ Data is sent to ChatMaxima only when you connect the plugin, sync content, or se
 == Screenshots ==
 
 1. Setup, step 1: sign in to ChatMaxima or create a free account
-2. Setup, step 2: choose the content to sync and watch it run
+2. Setup, step 2: choose the content to sync, run the sync and see what ChatMaxima has read
 3. Setup, step 3: name the chatbot, pick its role and tone, and try sample questions
-4. Post meta box showing sync status
-5. Bulk action for syncing multiple posts
-6. Home: connection, knowledge, chatbot and widget at a glance
+4. Setup, step 3: use MaxIA V4 (included) or your own OpenAI, Anthropic, Google or Groq key
+5. Setup, step 4: preview the real chat widget in the admin, then switch it on for visitors
+6. Home: connection, knowledge, chatbot and widget at a glance, each editable in place
+7. Post editor box showing sync status, with an exclude option
+8. Bulk action for syncing selected posts
 
 == Changelog ==
+
+= 2.1.1 =
+* The Knowledge step and Home now show how many synced pages ChatMaxima has actually read, with the reason when a page could not be read
+* A warning when the site is not reachable from the internet (localhost, a private address or a development domain), since ChatMaxima cannot read such pages
 
 = 2.1.0 =
 * New guided setup: Connect, Knowledge, Chatbot, Install, with progress saved between visits. The old Settings, Knowledge Sources and Content Sync pages are replaced by Setup (then Home) and Help
@@ -182,6 +188,9 @@ Data is sent to ChatMaxima only when you connect the plugin, sync content, or se
 * Token-based authentication
 
 == Upgrade Notice ==
+
+= 2.1.1 =
+Shows whether ChatMaxima has read your synced pages, and warns on sites it cannot reach.
 
 = 2.1.0 =
 New guided setup and Home page. Existing connections and the live widget are kept; open ChatMaxima in the admin menu to see the new Home.
